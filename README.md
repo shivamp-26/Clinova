@@ -71,15 +71,6 @@ When patients report sparse, realistic complaints instead of complete textbook v
 
 ---
 
-## 🛠️ Technology Stack
-
-| Layer | Technologies |
-| :--- | :--- |
-| **Frontend** | React.js, Tailwind CSS, Axios, Heroicons, Recharts |
-| **Backend API** | Java 21, Spring Boot 3.x, Spring Security 6, JWT, JPA, Hibernate, MySQL 8 |
-| **AI Triage Microservice** | Python 3.12, FastAPI, Google Gemini 2.5 Flash, `gemini-embedding-001`, ChromaDB, Scikit-Learn, Pandas, NumPy |
-| **Integrations** | Brevo HTTP Mail Client API (Port 443 HTTPS REST), Google GenAI SDK |
-
 ---
 
 ## 🚀 Local Development Setup
