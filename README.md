@@ -184,3 +184,13 @@ Clinova uses automated CI/CD pipelines:
 * **MySQL Service**: Dynamic instance linked to Java datasource configurations.
 * **Python AI Service**: Root directory `/ai-triage-engine`. Environment variable `GEMINI_API_KEY` bound to Google AI studio credentials.
 * **Linking**: Java backend uses `PYTHON_API_URL` targeting the Python microservice URL + `/api/v1/chat`.
+
+### Demo database
+
+Start the backend with the following option against a local test database to add 60 synthetic patients and 20 synthetic doctors.
+
+```powershell
+mvn spring-boot:run "-Dspring-boot.run.profiles=demo"
+```
+
+The seed skips existing email addresses. Demo doctors appear in the verified directory. Configure availability in the admin dashboard to test booking. Demo accounts have random passwords. Use a separate database because the records persist after the profile is disabled.

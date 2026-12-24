@@ -123,7 +123,7 @@ export const BookAppointmentPage = () => {
         <div className="text-center max-w-2xl mx-auto">
           <h1 className="text-4xl font-bold text-slate-900 tracking-tight">Our Specialists</h1>
           <p className="mt-4 text-lg text-slate-600">
-            Select a verified doctor from our comprehensive network and instantly book your consultation.
+            Choose a doctor to see available appointment times.
           </p>
         </div>
 
@@ -149,7 +149,7 @@ export const BookAppointmentPage = () => {
                 </div>
                 
                 <div className="pt-14">
-                  <div className="flex justify-between items-start mb-2">
+                  <div className="flex flex-wrap gap-2 justify-between items-start mb-2">
                     <div>
                       <h3 className="text-xl font-bold text-slate-900">Dr. {doctor.user.fullName}</h3>
                       <p className="text-teal-600 font-medium">{doctor.specialty}</p>

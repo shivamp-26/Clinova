@@ -14,7 +14,7 @@ export const NavBar = () => {
   };
 
   return (
-    <Navbar className="glass-navbar py-5" expand="lg">
+    <Navbar className="glass-navbar py-3" expand="lg">
       <Container>
         <Navbar.Brand as={Link} to="/" className="flex items-center gap-3 group">
           <div className="bg-teal-600 p-2.5 rounded-[14px] group-hover:rotate-12 transition-all duration-500 shadow-lg shadow-teal-600/20">
